@@ -6,7 +6,7 @@ A list of available Manga+Press Template Tags
 * **is_comic_page()**: Returns true if page is the Latest Comic Page.
 * **is_comic_archive_page()**: Returns true if page is the Comic Archives Page.
 Comic Template Tags
-* **mangapress_comic_navigation()**: Comic navigation function. Used for outputting comic navigation in posts.
+* **[mangapress_comic_navigation()](https://github.com/jesgs/mangapress/wiki/mangapress_comic_navigation)**: Comic navigation function. Used for outputting comic navigation in posts.
 
 ## Manga+Press Image Sizes
 These are meant to be used with the_post_thumbnail function. The sizes are defined on the Manga+Press Options page, under the Comic Page Options tab.
