@@ -1,4 +1,3 @@
-# Getting Started
 Now that you have activated the plugin, there are a few things you are going to need to know depending on whether you’re using your own theme or if you’re modifying a 3rd party WordPress? Theme.
 
 ## To get started:
