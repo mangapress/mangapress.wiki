@@ -3,7 +3,7 @@
 ### Order By
 This option determines how to order the comics — if they will be ordered according to their post ID or if they will be ordered according to the post date.
 
-### === Group Comics ===
+### Group Comics
 This options groups comics according to category. When enabled, this option will change the way pagination between comics is handled. For instance, if you have comics in two different categories, then comic pagination will only paginate between the comics in one of the two categories.
 
 ### Group By Parent Category
