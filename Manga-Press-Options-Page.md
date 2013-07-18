@@ -1,5 +1,3 @@
-## Basic Manga+Press Options
-
 ### Order By
 This option determines how to order the comics — if they will be ordered according to their post ID or if they will be ordered according to the post date.
 
