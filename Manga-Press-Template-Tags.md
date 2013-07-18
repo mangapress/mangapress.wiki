@@ -1,4 +1,3 @@
-# Manga+Press Template Tags
 A list of available Manga+Press Template Tags
 
 ## Conditional Template Tags
