@@ -1,4 +1,3 @@
-# Help
 ## Introduction
 Before you get started digging through this section, you might want to look at the Issue Tracker for possible reported bugs.
 
