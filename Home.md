@@ -1,5 +1,3 @@
-Welcome to the Manga+Press wiki!
-
 ## Introduction
 Before you get started digging through this section, you might want to look at the Issue Tracker for possible reported bugs.
 
@@ -7,6 +5,9 @@ Also, check out [Getting Started](Getting-Started) and [Template Tags](Manga-Pre
 
 ## Guides
 * [Getting Started](https://github.com/jesgs/mangapress/wiki/Getting-Started)
+  * [Installation](https://github.com/jesgs/mangapress/wiki/Installation)
+  * [Configuring Manga+Press](https://github.com/jesgs/mangapress/wiki/Configuring-Manga-Press)
+  * [Theme Customization](https://github.com/jesgs/mangapress/wiki/Theme-Customization)
 * [Template Tags](https://github.com/jesgs/mangapress/wiki/Manga-Press-Template-Tags)
 * [Read Me file](https://github.com/jesgs/mangapress/blob/master/README.md)
 
