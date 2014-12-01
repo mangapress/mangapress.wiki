@@ -1,5 +1,7 @@
 ## Overview
-Manga+Press comes with its own child-themes based off the WordPress themes TwentyEleven through TwentyFourteen. These themes live in the `mangapress\themes` directory (under `plugins`). The templates that Manga+Press uses can be found under `/comics` subdirectory of each child-theme. Manga+Press can also make use of the basic WordPress templates if the Manga+Press templates aren't available in the selected theme. More on WordPress templates here.
+Manga+Press comes with its own child-themes based off the WordPress themes TwentyEleven through TwentyFourteen. These themes live in the `mangapress\themes` directory (under `plugins`). The templates that Manga+Press uses can be found under `/comics` subdirectory of each child-theme. Manga+Press can also make use of the basic WordPress templates if the Manga+Press templates aren't available in the selected theme.
+
+By default, Manga+Press uses its own templates for the Latest Comic Page, Comic Archive Page, and Comic Post. The Manga+Press default templates can be found under `mangapress\templates`. Inside this directory is a sub-directory called `content`. This is specifically for the Latest Comic page and Comic Archive page, which works by filtering the page's content and replacing it with the generated content from these two templates. 
 
 ## Customizing a Third-Party Theme
 This example uses [Customizr](http://themesandco.com/customizr), one of the popular free themes available on WordPress.org. The example child-theme used can be downloaded [[here](http://www.manga-press.com/uploads/2014/11/mp-customizr.tar.gz)]
@@ -35,4 +37,12 @@ This example uses [Customizr](http://themesandco.com/customizr), one of the popu
 
 8. Save the file, then view one of the comic pages on the frontend of your website. Your comic posts should be integrated with the Customizr theme.
 
-### Some Common Pitfals
+9. A complete Customizr child-theme is available for download on the Manga+Press website: [[download](http://www.manga-press.com/uploads/2014/11/mp-customizr.tar.gz)]
+
+
+### Some Common Pitfalls
+
+**2.8.x-specific Pitfalls**
+
+With 2.8.x, one of the common pitfalls is the modified template hierarchy regarding the Latest Comic page, Comic Archive page, and the Comic Post. If you're experiencing unexpected output or skewed layouts (Manga+Press-related content output doesn't fit the theme), then it is best to turn this feature off by enabling the "Use Theme Template" feature for the Latest Comic and Comic Archive pages (in 2.9, Manga+Press does this by default). For the Comic Post view, try copying the `single.php` template from the your child-theme's parent and renaming it `single-comic.php`, then adding `mangapress_comic_navigation()` inside the main loop of the template, ideally below `the_title()` call.
+
