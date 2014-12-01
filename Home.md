@@ -4,7 +4,7 @@ Before you get started digging through this section, you might want to look at t
 Also, check out [Getting Started](Getting-Started) and [Template Tags](Manga-Press-Template-Tags) for information on getting started in using Manga+Press.
 
 ## Guides
-* [Getting Started](https://github.com/jesgs/mangapress/wiki/Getting-Started)
+* **Getting Started**
   * [Installation](https://github.com/jesgs/mangapress/wiki/Installation)
   * [Configuring Manga+Press](https://github.com/jesgs/mangapress/wiki/Configuring-Manga-Press)
   * [Theme Customization](https://github.com/jesgs/mangapress/wiki/Theme-Customization)
