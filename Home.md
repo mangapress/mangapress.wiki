@@ -1,7 +1,7 @@
 ## Introduction
 Before you get started digging through this section, you might want to look at the Issue Tracker for possible reported bugs.
 
-Also, check out [Getting Started](Getting-Started) and [Template Tags](Manga-Press-Template-Tags) for information on getting started in using Manga+Press.
+Also, check out the pages listed under **Getting Started** and [Template Tags](Manga-Press-Template-Tags) for information on getting started in using Manga+Press.
 
 ## Guides
 * **Getting Started**
