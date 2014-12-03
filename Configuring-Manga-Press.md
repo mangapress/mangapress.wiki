@@ -13,7 +13,7 @@ Start by creating two new pages in the WordPress Admin, then navigate to <b>Sett
 Starting with 2.9, the "Use Theme Template" option has been removed. Manga+Press automatically checks the theme for templates. If no templates are found, then Manga+Press defaults to its own templates.
 
 ##### Note:
-The "Order By" and "Comic Posts to Display" options are legacy options and no longer used. These options will be removed in the next version of Manga+Press.
+The "Order By" and "Comic Posts to Display" options are legacy options and no longer used. These options will be removed in Manga+Press v2.9.0.
 
 ### Configure Category Grouping
 On the "Basic" options tab of the Manga+Press Settings page, the first two options are "Group Comics" and "Use Parent Category." These two options control how navigation between comics is handled. By default, comics navigate between each other regardless of their assigned category.
