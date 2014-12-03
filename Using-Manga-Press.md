@@ -21,7 +21,7 @@ Click the _Publish_ buttom, or click the _Edit_ link next to **Publish Immediate
 
 Repeat the above process until you have a group of comics.
 
-*Depending which options are chosen in Manga+Press settings, this will have an impact on comic navigation. See [Configuring Manga+Press: Configure Comic Grouping](Configure-Manga-Press#configure-category-grouping) for more information.
+*Depending which options are chosen in Manga+Press settings, this will have an impact on comic navigation. See [Configuring Manga+Press: Configure Comic Grouping](Configuring-Manga-Press#configure-category-grouping) for more information.
 
 #### Editing and Removing Comics
 Editing and removing comics works the same as default WordPress posts and pages. Clicking on the title of an existing comic in the **Comic** screen or the **Edit** link when hovering over the same title take you to the Edit Comic screen.
