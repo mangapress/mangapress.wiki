@@ -9,7 +9,9 @@ Also, check out the pages listed under **Getting Started** and [Template Tags](M
   * [Configuring Manga+Press](Configuring-Manga-Press)
   * [Theme Customization](Theme-Customization)
   * [Using Manga+Press](Using-Manga-Press)
-* [Template Tags](https://github.com/jesgs/mangapress/wiki/Manga-Press-Template-Tags)
+* **Developers**
+  * [Template Tags](Manga-Press-Template-Tags)
+  * [Functions](Manga-Press-Functions)
 * [Read Me file](https://github.com/jesgs/mangapress/blob/master/README.md)
 
 ## Quick FAQ
