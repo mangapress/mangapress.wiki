@@ -28,5 +28,5 @@ Editing and removing comics works the same as default WordPress posts and pages.
 
 Clicking on the **Trash** link (which appears when you hover over the title) will put the comic in the Trash bin, from where you can either restore it or delete it permanently.
 
-### Organizing Your Comics with the Series taxonomy
-**Coming Soon**
+### Organizing Your Comics with the Series Taxonomy
+Comics can be ordered by category, just like regular WordPress posts. However, for Comics we have a custom taxonomy labeled "Series," which works like the default WordPress category taxonomy. Using this taxonomy, you can group your comics according to chapters, issues, or even serials. Using the Series taxonomy can also control how you navigate between each comic. The [Configure Category Grouping](Configuring-Manga-Press#configure-category-grouping) section of the Configuring Manga+Press guide offers more information on comic organization and how navigation behaves between categories.
