@@ -1,0 +1,24 @@
+## FAQ (Frequently Asked Questions)
+#### _I'm using the bundled theme for TwentyEleven, -Twelve, or -Thirteen but the Custom CSS and/or Insert Navigation options have no effect? Or they add a second navigation bar_
+
+This is because the navigation for the comics is built into the theme. Using a different theme or overriding the default theme's template will allow you to use the options. (however, see [issue #17](https://github.com/jesgs/mangapress/issues/17) for additional issues)
+
+#### _Is Manga+Press responsive?_
+
+Not by itself. However, Manga+Press doesn't really output markup other than the comic navigation. Responsiveness depends on the theme that is being used. The themes bundled with Manga+Press — the TwentyEleven thru TwentyFourteen child-themes — all have some level of responsiveness that is dependent on their parent themes.
+
+#### _Does Manga+Press work on WordPress Multi-site?_
+
+Yes, it does. However, the embedded themes that are included with Manga+Press are not detected. These themes will need to be moved to the wp-content/themes directory to work correctly. This is a [known issue](https://github.com/jesgs/mangapress/issues/33).
+
+#### _Is Manga+Press compatible with Advanced Custom Fields_
+
+Yes, it is! Manga+Press is simply a stripped down custom post-type with a custom Featured Image meta-box. Like any other post-type, you can add a new field group using ACF — however, you _will_ have to configure your theme to display these custom fields.
+
+#### _Is Manga+Press compatible with the WPML plugin?_
+
+I have never had the chance to test Manga+Press with the WPML plugin so I can't really guarantee compatibility. Since Manga+Press works like a standard WordPress post, and WPML _is_ compatible with custom post-types, this shouldn't be a problem.
+
+#### _Do you take feature requests?_
+
+I do take feature requests, but I also judge each request on the basis of how well the new feature fits into Manga+Press' current functionality and also how feasible the new feature is to implement into Manga+Press' core.
