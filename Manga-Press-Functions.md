@@ -6,6 +6,7 @@
 * [`mangapress_get_comic_term_title()`](mangapress_get_comic_term_title): Retrieve the title of the term (Series Taxonomy) assigned to the comic post.
 * [`mangapress_get_previous_post_in_loop()`](mangapress_get_previous_post_in_loop): Retrieve the previous comic post from the current one in the Loop.
 * [`mangapress_get_next_post_in_loop()`](mangapress_get_next_post_in_loop): Retrieve the next comic post from the current one in the loop.
+* [`mangapress_get_calendar()`](mangapress_get_calendar): Display a calendar showing available post-days.
 * [`mangapress_month_link()`](mangapress_month_link): Return a month url specific to comic posts
 * [`mangapress_day_link()`](mangapress_month_link): Return a day url specific to comic posts
 
@@ -36,3 +37,4 @@
   * [`the_comic_content`](the_comic_content):
   * [`the_latest_comic_content_error`](the_latest_comic_content_error):
   * [`the_latest_comic_content`](the_latest_comic_content):
+  * [`mangapress_get_calendar`](mangapress_get_calendar):
