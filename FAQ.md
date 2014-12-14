@@ -25,4 +25,8 @@ I have never had the chance to test Manga+Press with the WPML plugin so I can't 
 
 #### _Do you take feature requests?_
 
-I do take feature requests, but I also judge each request on the basis of how well the new feature fits into Manga+Press' current functionality and also how feasible the new feature is to implement into Manga+Press' core.
+I do take feature requests — however, there are a few criteria on which I judge each request:
+
+1. Does the new feature fit with Manga+Press' current goals?
+2. How well will the new feature fit with Manga+Press' current functionality?
+3. The level of effort needed to integrate the new feature into the Manga+Press core.
