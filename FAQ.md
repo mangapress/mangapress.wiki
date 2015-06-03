@@ -30,3 +30,6 @@ I do take feature requests — however, there are a few criteria on which I judg
 1. Does the new feature fit with Manga+Press' current goals?
 2. How well will the new feature fit with Manga+Press' current functionality?
 3. The level of effort needed to integrate the new feature into the Manga+Press core.
+
+#### _Do you provide support for 3rd party themes?_
+Sorry, no I don't. The only themes that I provide support for are the themes that come with Manga+Press (which are child-themes of the default WordPress themes). This is because I can't predict how other themes will interact with Manga+Press.
