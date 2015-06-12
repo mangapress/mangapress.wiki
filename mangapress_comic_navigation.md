@@ -10,10 +10,10 @@ Generates an unordered list of links for navigating between comic posts. Should 
 
 ## Parameters:
 * `$query (WP_Query)` WP_Query object.
-* `$args (args)` Navigation output arguments
+* `$args (array)` Navigation output arguments
 * `$echo (boolean)` Specifies whether to echo comic navigation or return it as a string. Defaults to true.
 
-`$args` Parameters:
+#### Parameters for `$args`:
 * `$container`: Wrapper tag for comic navigation. Defaults to nav. Use false for no container.
 * `$container_attr`: Attributes for container tag. Can be used for setting custom IDs or classes. Defaults to `array('id' => 'comic-navigation')`.
 * `$items_wrap`: Navigation items wrapper. Defaults to `<ul%1$s>%2$s</ul>`. Can be useful for those situations when you don't want the navigation to be an unordered list.
