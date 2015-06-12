@@ -3,7 +3,9 @@ Generates an unordered list of links for navigating between comic posts. Should 
 
 ## Usage:
 ```php
-<?php mangapress_comic_navigation($query, $args, $echo); ?>
+<?php 
+    mangapress_comic_navigation($query, $args, $echo);
+?>
 ```
 
 ## Parameters:
