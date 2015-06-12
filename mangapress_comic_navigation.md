@@ -2,7 +2,9 @@
 Generates an unordered list of links for navigating between comic posts. Should be used inside a loop.
 
 ## Usage:
-`<?php mangapress_comic_navigation($query, $args, $echo); ?>`
+```php
+<?php mangapress_comic_navigation($query, $args, $echo); ?>
+```
 
 ## Parameters:
 * `$query (WP_Query)` WP_Query object.
