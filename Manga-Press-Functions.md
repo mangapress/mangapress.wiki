@@ -23,13 +23,12 @@
 * [`mangapress_comic_navigation_last`](mangapress_comic_navigation_last):
 * [`mangapress_comic_navigation_items`](mangapress_comic_navigation_items):
 
-
-### New in v2.9
 #### Actions
   * [`mangapress_after_plugin_activation`](mangapress_after_plugin_activation): Allow other plugins to add to Manga+Press' activation sequence.
   * [`latest_comic_start`](latest_comic_start): Runs at the start of the Latest Comic loop.
   * [`latest_comic_end`](latest_comic_end): Runs at the end of the Latest Comic loop.
-
+  * [`mangapress_comic_metabox_top`](mangapress_comic_metabox_top): **v3.0** Used for inserting content in the top portion of the comic meta box.
+  * [`mangapress_comic_metabox`](mangapress_comic_metabox): **v3.0** Comic meta box content markup
 #### Filters
   * [`mangapress_comic_front_slug`](mangapress_comic_front_slug): Allow plugins to modify the Comic post-type front slug (default: /comic/)
   * [`the_comicarchive_content_error`](the_comicarchive_content_error): Filters the 'No Comics' message on the Comic Archive page.
@@ -38,3 +37,7 @@
   * [`the_latest_comic_content_error`](the_latest_comic_content_error):
   * [`the_latest_comic_content`](the_latest_comic_content):
   * [`mangapress_get_calendar`](mangapress_get_calendar):
+  * [`mangapress_set_image_html_custom`](mangapress_set_image_html_custom): **v3.0** Add new markup for setting the comic image in the meta box.
+  * [`mangapress_set_image_html`](mangapress_set_image_html): **v3.0** Modify the default markup for the comic meta box
+  * [`mangapress_remove_image_html_custom`](mangapress_remove_image_html_custom): **v3.0** Add new "remove image" markup
+  * [`mangapress_remove_image_html`](mangapress_remove_image_html): **v3.0** Modify default "remove image" markup
