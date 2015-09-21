@@ -37,6 +37,7 @@
   * [`the_latest_comic_content_error`](the_latest_comic_content_error):
   * [`the_latest_comic_content`](the_latest_comic_content):
   * [`mangapress_get_calendar`](mangapress_get_calendar):
+  * [`save_post_mangapress_comic`](save_post_mangapress_comic): Runs when a comic post is saved.
   * [`mangapress_set_image_html_custom`](mangapress_set_image_html_custom): **v3.0** Add new markup for setting the comic image in the meta box.
   * [`mangapress_set_image_html`](mangapress_set_image_html): **v3.0** Modify the default markup for the comic meta box
   * [`mangapress_remove_image_html_custom`](mangapress_remove_image_html_custom): **v3.0** Add new "remove image" markup
