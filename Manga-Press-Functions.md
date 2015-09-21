@@ -1,7 +1,4 @@
 ## Manga+Press Functions
-* [`mangapress_comic_insert_navigation()`](mangapress_comic_insert_navigation): Inserts navigation on single comic pages when "Insert Navigation" is enabled
-
-### New Functions in v2.9
 * [`mangapress_get_comic_term_ID()`](mangapress_get_comic_term_ID): Retrieve the ID of the term (Series Taxonomy) assigned to the comic post.
 * [`mangapress_get_comic_term_title()`](mangapress_get_comic_term_title): Retrieve the title of the term (Series Taxonomy) assigned to the comic post.
 * [`mangapress_get_previous_post_in_loop()`](mangapress_get_previous_post_in_loop): Retrieve the previous comic post from the current one in the Loop.
