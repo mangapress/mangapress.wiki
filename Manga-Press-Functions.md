@@ -1,6 +1,4 @@
 ## Manga+Press Functions
-* [`mangapress_get_comic_term_ID()`](mangapress_get_comic_term_ID): Retrieve the ID of the term (Series Taxonomy) assigned to the comic post.
-* [`mangapress_get_comic_term_title()`](mangapress_get_comic_term_title): Retrieve the title of the term (Series Taxonomy) assigned to the comic post.
 * [`mangapress_get_previous_post_in_loop()`](mangapress_get_previous_post_in_loop): Retrieve the previous comic post from the current one in the Loop.
 * [`mangapress_get_next_post_in_loop()`](mangapress_get_next_post_in_loop): Retrieve the next comic post from the current one in the loop.
 * [`mangapress_get_calendar()`](mangapress_get_calendar): Display a calendar showing available post-days.
