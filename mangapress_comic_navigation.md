@@ -1,14 +1,14 @@
-## Description:
+### Description:
 Generates an unordered list of links for navigating between comic posts. Should be used inside a loop.
 
-## Usage:
+### Usage:
 ```php
 <?php 
     mangapress_comic_navigation($query, $args, $echo);
 ?>
 ```
 
-## Parameters:
+### Parameters:
 * `$query (WP_Query)` WP_Query object.
 * `$args (array)` Navigation output arguments
 * `$echo (boolean)` Specifies whether to echo comic navigation or return it as a string. Defaults to true.
