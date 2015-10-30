@@ -9,9 +9,6 @@ Start by creating two new pages in the WordPress Admin, then navigate to <b>Sett
 #### For 2.9.x
 Starting with 2.9, the "Use Theme Template" option has been removed. Manga+Press automatically checks the theme for templates. If no templates are found, then Manga+Press defaults to its own templates.
 
-#### For 2.8.x
-2.8 introduced the option to selectively use templates provided by the theme. This is determined by the "Use Theme Template" option directly below each page drop-down. When this option is checked, Manga+Press will ignore its own templates and look for these templates inside the `comics` directory inside your theme.
-
 ##### Note:
 The "Order By" and "Comic Posts to Display" options are legacy options and no longer used. These options have been removed in Manga+Press v2.9.0.
 
