@@ -21,7 +21,7 @@ Yes, it is! Manga+Press is simply a stripped down custom post-type with a custom
 
 #### _Is Manga+Press compatible with the WPML plugin?_
 
-I have never had the chance to test Manga+Press with the WPML plugin so I can't really guarantee compatibility. Since Manga+Press works like a standard WordPress post, and WPML _is_ compatible with custom post-types, this shouldn't be a problem.
+I have never had the chance to test Manga+Press with the WPML plugin so I cannot guarantee compatibility.
 
 #### _Do you take feature requests?_
 
