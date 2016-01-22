@@ -23,7 +23,7 @@ This option only works when the "Group Comics" option is selected. It works simi
 
 #### 
 ### Custom Comic Page image sizes
-**coming soon**
+This setting is intended to control the size of the image displayed. Manga+Press uses the WordPress thumbnail system to create image sizes based on values entered by the user. This is the image-size used on the Latest Comic page. This image can also be loaded in your template using `<?php the_post_thumbnail('comic-page'); ?>`
 
 ### Navigation
 #### For 3.0.x
