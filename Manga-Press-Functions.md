@@ -8,7 +8,7 @@
 
 ## Manga+Press Custom Hooks and Filters (for developers)
 #### Filters
-* [`mangapress_bookmark_styles`](mangapress_bookmark_styles): Modify array of styles responsible for styling the bookmark history popup.
+* [`mangapress_bookmark_styles`](mangapress_bookmark_styles): **v3.0** Modify array of styles responsible for styling the bookmark history popup.
 * `mangapress_option_fields`: can be used for modifying array of options fields. Must be run on admin_init.
 * `mangapress_option_section`: can be used to change the available sections/tabs on the Manga+Press Options page (not tested).
 * `template_include_single_comic`: Use to add a template to the template-stack for the Single Comic page.
